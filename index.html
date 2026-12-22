@@ -21,6 +21,16 @@ section{padding:112px 0}.section-head{display:flex;justify-content:space-between
 footer{border-top:1px solid var(--line);padding:30px 0;color:var(--muted);font-size:11px;letter-spacing:.08em}.foot{display:flex;justify-content:space-between;gap:20px;align-items:center}.social{color:var(--gold)}
 @media(max-width:760px){header{height:70px}nav{gap:14px}nav a:not(.nav-cta){display:none}.hero{min-height:700px;background-position:60% center}.hero-inner{padding-top:50px}.intro,.contact{grid-template-columns:1fr;gap:50px}.intro-img{height:420px;margin-right:15px}.section-head{display:block}.section-head p{margin-top:20px}.grid{grid-template-columns:1fr 1fr}.tile{min-height:280px}.tile:nth-child(2),.tile:nth-child(3){margin-top:0}.tile:first-child{grid-column:span 2;min-height:380px}.services{grid-template-columns:1fr}.service,.service+.service{padding:25px 0;border-left:0}.service img{height:220px}.foot{flex-direction:column;align-items:flex-start}}
 @media(max-width:420px){.grid{grid-template-columns:1fr}.tile:first-child{grid-column:auto}.tile{min-height:340px}}
+
+/* Fixed quick-contact bar */
+.quick-contact{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);z-index:1000;display:flex;align-items:center;gap:6px;padding:8px;background:rgba(22,22,20,.94);border:1px solid rgba(200,168,121,.55);box-shadow:0 12px 38px rgba(0,0,0,.38);backdrop-filter:blur(14px);border-radius:999px;white-space:nowrap}
+.quick-contact a{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 18px;border-radius:999px;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--ink);transition:background .2s,color .2s}
+.quick-contact a:hover{background:#ffffff12;color:var(--gold)}
+.quick-contact .quick-book{background:var(--gold);color:#17130e}
+.quick-contact .quick-book:hover{background:#dfc49c;color:#17130e}
+.quick-contact .quick-icon{font-size:15px;line-height:1}
+@media(max-width:520px){.quick-contact{bottom:10px;width:calc(100% - 20px);justify-content:space-between;gap:2px;padding:6px}.quick-contact a{flex:1;padding:12px 5px;font-size:9px;letter-spacing:.035em;gap:5px}.quick-contact .quick-icon{font-size:14px}}
+
 </style>
 </head>
 <body>
@@ -48,5 +58,10 @@ footer{border-top:1px solid var(--line);padding:30px 0;color:var(--muted);font-s
 <section id="contact"><div class="wrap contact"><div><div class="eyebrow">Have a date in mind?</div><h2>Let’s make<br>it memorable.</h2><p>Tell us what you’re planning, the date and the kind of photographs you’re looking for. We’ll get back to you to discuss availability and details.</p></div><div class="contact-card"><h3>Start a conversation</h3><p>Call or WhatsApp Abhay for wedding, pre-wedding, engagement, anniversary and birthday bookings. You can also message AP Photography on Instagram.</p><a class="btn" href="tel:+919198397518">Call 9198397518</a><a class="btn ghost" href="https://wa.me/919198397518" target="_blank" rel="noopener">WhatsApp&nbsp; ↗</a><a class="text-link" href="https://www.instagram.com/ap_photography______/" target="_blank" rel="noopener">Instagram @ap_photography______ ↗</a></div></div></section>
 </main>
 <footer><div class="wrap foot"><div>© <span id="year"></span> AP PHOTOGRAPHY. ALL RIGHTS RESERVED.</div><a class="social" href="https://www.instagram.com/ap_photography______/" target="_blank" rel="noopener">@AP_PHOTOGRAPHY______ · INSTAGRAM ↗</a><div>Made for moments that matter.</div></div></footer>
+<div class="quick-contact" aria-label="Quick contact options">
+<a href="tel:+919198397518" aria-label="Call 9198397518"><span class="quick-icon">☎</span><span>9198397518</span></a>
+<a href="https://www.instagram.com/ap_photography______/" target="_blank" rel="noopener noreferrer" aria-label="Instagram AP Photography"><span class="quick-icon">◎</span><span>Instagram</span></a>
+<a class="quick-book" href="#contact" aria-label="Book a photography session"><span class="quick-icon">✦</span><span>Book Now</span></a>
+</div>
 <script>document.getElementById('year').textContent=new Date().getFullYear();</script>
 </body></html>
